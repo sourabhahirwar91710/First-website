@@ -100,4 +100,9 @@ button{
 .marquri{
     display: flex;
     background-color: red;
+    gap: 90px;
+    font-size: large;
+    color: white;
+    padding-top: 8px;
+    padding-bottom: 8px;
 }
